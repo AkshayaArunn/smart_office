@@ -1,0 +1,12 @@
+Sept 24, 2025 5:52:58 PM main.java.org.example.smartoffice.manager.OfficeManager initRooms
+INFO: Initialized 3 rooms
+Sept 24, 2025 5:54:31 PM main.java.org.example.smartoffice.manager.BookingService createBooking
+INFO: Created booking: Booking{id=eb6bd335-0a09-4f73-b567-db20cec298bf, room=1, start=2025-09-24T23:59, end=2025-09-25T00:59, status=ACTIVE, occupied=false}
+Sept 24, 2025 5:59:31 PM main.java.org.example.smartoffice.manager.BookingService lambda$scheduleAutoRelease$3
+INFO: Auto-released booking: eb6bd335-0a09-4f73-b567-db20cec298bf
+Sept 26, 2025 10:57:50 PM org.example.smartoffice.manager.OfficeManager initRooms
+INFO: Initialized 3 rooms
+Sept 26, 2025 10:58:15 PM org.example.smartoffice.manager.OfficeManager shutdown
+INFO: OfficeManager shutdown.
+Sept 26, 2025 10:58:15 PM org.example.smartoffice.SmartOfficeApp main
+INFO: Application terminated.
