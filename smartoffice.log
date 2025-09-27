@@ -10,3 +10,5 @@ Sept 26, 2025 10:58:15 PM org.example.smartoffice.manager.OfficeManager shutdown
 INFO: OfficeManager shutdown.
 Sept 26, 2025 10:58:15 PM org.example.smartoffice.SmartOfficeApp main
 INFO: Application terminated.
+Sept 27, 2025 6:53:50 AM org.example.smartoffice.manager.OfficeManager initRooms
+INFO: Initialized 3 rooms

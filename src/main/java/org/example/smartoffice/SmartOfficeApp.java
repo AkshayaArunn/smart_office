@@ -39,7 +39,19 @@ public class SmartOfficeApp {
         Scanner sc = new Scanner(System.in);
 
         System.out.println(ConsoleColors.CYAN + ConsoleColors.BOLD +
-                "\n Welcome to Smart Office Booking System!!!\n" + ConsoleColors.RESET);
+                "\n WELCOME TO SMART OFFICE BOOKING APPLICATION!!!\n" + ConsoleColors.RESET);
+        System.out.println("You can here explore the features:\n");
+        System.out.println("1.\tBook a room\r\n" + //
+                        "2.\tCancel a booking\r\n" + //
+                        "3.\tAdd people into a room\r\n" + //
+                        "4.\tRemove people from a room\r\n" + //
+                        "5.\tShow status\r\n" + //
+                        "6.\tInitialize rooms\r\n" + //
+                        "7.\tChange capacity\r\n" + //
+                        "8.\tAuto release timer\r\n" + //
+                        "9.\tOccupancy threshold\r\n" + //
+                        "10..\tExit the system\r\n" + //
+                        "");
         System.out.println("Type 'help' to see available commands.\n");
 
         while (running) {
@@ -87,7 +99,7 @@ public class SmartOfficeApp {
         System.out.println("  removeOccupant <roomId> <count>                         → Remove people from a room");
         System.out.println("  status all | status <id> | status booking <uuid> | s    → Show status");
         System.out.println("  config roomCount <n>                                    → Initialize rooms");
-        System.out.println("  config roomCapacity <id> <cap>                          → Change capacity");
+        System.out.println("  config roomCapacity <id> <capacity>                     → Change capacity");
         System.out.println("  config autoReleaseSeconds <s>                           → Auto release timer");
         System.out.println("  config occupancyThreshold <n>                           → Occupancy threshold");
         System.out.println("  exit | quit                                             → Exit the system\n");
